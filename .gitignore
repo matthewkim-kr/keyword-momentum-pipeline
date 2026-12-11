@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+data/staging/*
+data/output/*
+data/raw_csv/*
+!data/raw_csv/sample_data.csv
+!data/staging/.gitkeep
+!data/output/.gitkeep
+.DS_Store
